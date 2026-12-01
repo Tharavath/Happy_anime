@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="kh">
+    <head>
+        <meta charset = "UTF-8"/>
+        <meta name = "viewport" content="width=device-width, initial-scale=1.0"/>
+        <Title>HappyAnime</Title>
+        <link rel="stylesheet" href = "style.css"/>
+    </head>
+    <body>
+        <!--Header-->
+        <header>
+            <a href="#" Class="logo" onclick="switchTab('home',event)">Ani<span>Stream</span></a>
+            <nav>
+                <ul>
+                    <li><a href ="#" class="nav-link active" onclick="switchTab('home',event)">Home</a></li>
+                    <li><a href ="#" class="nav-link" onclick="switchTab('simulcasts',event)">Live Simulcasts</a></li>
+                    <li><a href ="#" class="nav-link active" onclick="switchTab('popular',)">Popular</a></li>
+                    <li><a href ="#" class="nav-link active" onclick="switchTab('genres',)">Genres</a></li>
+                </ul>
+            </nav>
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="Your favorite HappyAnime..."/>
+            </div>
+         </header>
+
+         <!--Main Content-->
+         <div class="container">
+
+            <!--View 1: Home-->
+            <div id="view-home" class="page-view active">
+                <div class="stream-layout">
+                    <div class="player-wrapper">
+                        <div class="video-container">
+                            <video id="HappyAnimePlayer" controls autoplay muted loop>
+                                <source src="ដាក់វេបសាយ​រឿង"type="video/mp4">
+                            </video>
+                            <div class="live-badge">
+                                <div class="live-dot"></div>
+                                LIVE SIMULCAST
+                            </div>
+                        </div>
+                        <div class="stream-info">
+                            <h1 id="currentTitle">Cyber Samurai</h1>
+                            <div class="stream-meta">
+                                <span>👁️ </span>
+                                
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </div>
+    </body>
+</html>
