@@ -32,7 +32,7 @@
                     <div class="player-wrapper">
                         <div class="video-container">
                             <video id="HappyAnimePlayer" controls autoplay muted loop>
-                                <source src="ដាក់វេបសាយ​រឿង"type="video/mp4">
+                                <source src="https://hianime.ms/watch-overflow-uncensored-episode-1-0c6bf"type="video/mp4">
                             </video>
                             <div class="live-badge">
                                 <div class="live-dot"></div>
@@ -42,11 +42,28 @@
                         <div class="stream-info">
                             <h1 id="currentTitle">Cyber Samurai</h1>
                             <div class="stream-meta">
-                                <span>👁️ </span>
-                                
+                                <span>👁️ Number of Watching</span>
+                                <span>⭐ Number of Rating</span>
+                                <span>Sub | Dub</span>
+                            </div>
+                            <div class="episodes-bar">
+                                <button class="ep-btn" onclick="changeEpisode(10, this)">EP 10</button>
+                                <button class="ep-btn" onclick="changeEpisode(11, this)">EP 11</button>
+                                <button class="esp-btn active" onclick="changeEpisode(12, this)">EP12 (LIVE)</button>
                             </div>
                         </div>
                     </div>
+
+                    <!--Live Chat-->
+                    <div class="chat-box">
+                        <div class="chat-header">Live Stream Chat</div>
+                        <div class="chat-messages" id="chatMessages">
+                            <div class="msg"><span>Sakurafan99:</span>That anime quality is insane!!</div>
+                            <div class="msg"><span>Kenji_Kun</span>Finally Episode 12 is here!</div>
+                            <div class="msg"><span>OtakuMode:</span> Opening song never gets old 🔥</div>
+                        </div>
+                        <div class="chat-input">
+                            <input type="text" id="chatInput" placeholder="Say 
                 </div>
             </div>
          </div>
